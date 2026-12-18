@@ -4,6 +4,8 @@ import { requireAuth, unauthorizedResponse } from "@/lib/auth";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { detectSiteIcon } from "@/lib/icon-detect";
 
+export const dynamic = "force-dynamic";
+
 export async function POST(req: Request) {
   try {
     const user = await requireAuth();

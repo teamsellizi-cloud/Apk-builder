@@ -4,6 +4,8 @@ import { db } from "@/db";
 import { appSettings } from "@/db/schema";
 import { requireAuth, unauthorizedResponse } from "@/lib/auth";
 
+export const dynamic = "force-dynamic";
+
 export async function POST(req: Request) {
   try {
     const user = await requireAuth();

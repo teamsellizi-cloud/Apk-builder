@@ -6,6 +6,8 @@ import { executeBuildJob } from "@/lib/build-runner";
 import { AppCustomization, BuildType } from "@/types";
 import { requireAuth, unauthorizedResponse } from "@/lib/auth";
 
+export const dynamic = "force-dynamic";
+
 export async function POST(
   req: Request,
   { params }: { params: Promise<{ id: string }> }

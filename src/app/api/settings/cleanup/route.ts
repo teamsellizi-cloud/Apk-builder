@@ -5,6 +5,8 @@ import { lt } from "drizzle-orm";
 import { deleteArtifact } from "@/lib/storage";
 import { requireAuth, unauthorizedResponse } from "@/lib/auth";
 
+export const dynamic = "force-dynamic";
+
 export async function POST() {
   try {
     const user = await requireAuth();

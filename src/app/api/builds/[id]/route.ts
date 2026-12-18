@@ -6,6 +6,8 @@ import { generateSignedDownloadToken } from "@/lib/signed-urls";
 import { deleteArtifact } from "@/lib/storage";
 import { requireAuth, unauthorizedResponse } from "@/lib/auth";
 
+export const dynamic = "force-dynamic";
+
 export async function GET(
   req: Request,
   { params }: { params: Promise<{ id: string }> }

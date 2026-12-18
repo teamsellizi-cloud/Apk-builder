@@ -9,6 +9,8 @@ import { uploadZipToStorage, copyZipInStorage, isSupabaseConfigured } from "@/li
 import { defaultConfig } from "@/lib/default-config";
 import { checkRateLimit } from "@/lib/rate-limit";
 
+export const dynamic = "force-dynamic";
+
 export async function GET(req: Request) {
   try {
     await ensureDefaultUserAndSettings();

@@ -4,6 +4,8 @@ import { appSettings, builds } from "@/db/schema";
 import { eq, sql } from "drizzle-orm";
 import { ensureDefaultUserAndSettings, requireAuth, unauthorizedResponse } from "@/lib/auth";
 
+export const dynamic = "force-dynamic";
+
 export async function GET() {
   try {
     await ensureDefaultUserAndSettings();

@@ -5,6 +5,8 @@ import { eq } from "drizzle-orm";
 import { verifySignedDownloadToken } from "@/lib/signed-urls";
 import { downloadArtifactBuffer } from "@/lib/storage";
 
+export const dynamic = "force-dynamic";
+
 export async function GET(
   req: Request,
   { params }: { params: Promise<{ id: string }> }

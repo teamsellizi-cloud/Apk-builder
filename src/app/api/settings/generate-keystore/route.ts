@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { generateRealAndroidKeystore } from "@/lib/keystore-generator";
 import { requireAuth, unauthorizedResponse } from "@/lib/auth";
 
+export const dynamic = "force-dynamic";
+
 export async function POST(req: Request) {
   try {
     const user = await requireAuth();

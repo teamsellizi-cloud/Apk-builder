@@ -4,6 +4,8 @@ import { builds } from "@/db/schema";
 import { eq } from "drizzle-orm";
 import { verifySignedDownloadToken } from "@/lib/signed-urls";
 
+export const dynamic = "force-dynamic";
+
 // The GitHub runner fetches the icon and splash image here with a signed, expiring link.
 // They are not sent as workflow inputs because GitHub limits inputs to about 65 KB.
 export async function GET(
